@@ -1,0 +1,396 @@
+*AgOpenGPS &#45; ALL in One PCB*
+
+# _Standard or Micro_
+
+<blockquote>
+
+The first choice that we will have to make is which model of GPS receiver we are going to use:
+
+Standard
+
+!{width:200px;height:200px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image1.jpeg!
+
+"$":https://www.ardusimple.com/product/simplertk2b/
+
+Micro
+
+!{width:188px;height:188px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image2.jpeg(simpleRTK2B micro sma through hole)!
+
+"$":https://www.ardusimple.com/product/simplertk2b-micro/
+
+Options :
+
+RF connector &#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&gt; SMA
+
+Form Factor&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&#45;&gt; Through hole
+
+</blockquote>
+
+#2 *Antenna*
+
+!{width:147px;height:147px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image3.png!
+
+"$":https://www.ardusimple.com/product/ann-mb-00-ip67/
+
+#3 *Single or dual*
+
+bq. This choice is not important for the PCB model that you are going to make, it is only important to buy the receivers and antennas.
+
+
+
+#4 *How order/build PCB*
+
+We use the JCLPCB service to manufacture our PCBs, but you can use another supplier if you prefer.
+
+"$":https://jlcpcb.com/
+
+1.&#45; Click on "*Order Now*":https://cart.jlcpcb.com/quote to access the page to place the order
+
+!{width:566px;height:366px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image4.png!
+
+2.&#45; Add gerber file, this files contents all info about PCB desing, these files are located in *AgOpenGPS/Support/TeensyModules/Board*
+
+!{width:422px;height:127px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image5.png!
+
+3.&#45; We will use the Micro or Standard folder depending on our choice of receiver
+
+4.&#45; Inside each folder we will find three files that we are going to use
+
+!{width:510px;height:69px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image6.png!
+
+5.&#45; Upload Gerber.zip file in JCLPCB
+
+!{width:566px;height:266px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image7.png!
+
+6.&#45; Activate PCB Assembly
+
+!{width:566px;height:387px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image8.png!
+
+Here you need select assemble top side, and other important things are PCBA quantity, you can choose 5 full PCB (with SMD components soldered) or only 2 full PCB and 3 empty. If you choose Confirm Parts placement an JCLPCB engineer will correct your part placement and polarity (this action need your confirmation)
+
+7.&#45; Bom and CPL files
+
+!{width:566px;height:215px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image9.png!
+
+Here upload the other two files, the BOM and the CPL, BOM is components list, and CPL is the place
+
+!{width:566px;height:215px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image10.png!
+
+8.&#45; Select Parts
+
+!{width:566px;height:215px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image11.png!
+
+A list of all the components opens, with all the details of each one, the name, the quantity, the price...
+
+We will have *Confirmed parts, Non&#45;selected parts* (in red), which are the components that we will have to buy elsewhere (for example, the GPS receiver or the BNO085) and parts in *Inventory Storage* (restocking) due to supply problems. In these parts you can try to find a substitute in JLCPCB or in another provider (with this last option you will have to solder it yourself).
+
+9.&#45; Quote
+
+!{width:566px;height:291px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image12.png!
+
+We are done, we just need to pay and wait for the postman :)
+
+#5 *Compo1nents*
+
+1.&#45; AMPSEAL Connector Automotive Header 776087&#45;1
+
+!{width:566px;height:634px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image13.png!
+
+2.&#45; Housing for Female Terminals, Wire&#45;to&#45;Board, 23 Position, .157 in [4 mm] Centerline, Sealable, Black, Power &amp; Signal, AMPSEAL 770680&#45;1
+
+!{width:220px;height:165px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image14.png!
+
+3.&#45; Teensy 4.1 Development Board
+
+!{width:382px;height:540px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image15.png!
+
+4.&#45; Cytron MD13S &#45; Cytron 13Amp Motor Driver
+
+!{width:311px;height:269px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image16.png!
+
+5.&#45; WAS (Wheel Angle Sensor)
+
+!{width:127px;height:131px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image17.png! !{width:166px;height:170px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image18.png! !{width:160px;height:160px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image19.png!
+
+6.&#45; Optional in Dual receiver, mandatory for single. BNO085X
+
+!{width:259px;height:194px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image20.png!
+
+7.&#45; Jumpers
+
+!{width:285px;height:213px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image21.png!
+
+8.&#45; Power ON switch, optional
+
+!{width:205px;height:187px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image22.png!
+
+9.&#45; Ethernet Cable (CAT6 recommended)
+
+!{width:224px;height:224px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image23.png!
+
+10.&#45; Tablet Windows (800 nits recommended)
+
+!{width:235px;height:168px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image24.png! !{width:216px;height:181px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image25.png!
+
+11.&#45; Motor or Valves
+
+!{width:220px;height:119px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image26.png! !{width:230px;height:147px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image27.jpeg!
+
+#6 *WIRINGS and CONNECTIONS*
+
+<table>
+<col width="23%" />
+<col width="5%" />
+<col width="14%" />
+<col width="56%" />
+<thead>
+<tr class="header">
+<th align="left">Component</th>
+<th align="left">PIN</th>
+<th align="left">Optional PIN</th>
+<th align="left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Battery &#43;</td>
+<td align="left">22</td>
+<td align="left"></td>
+<td align="left">&#43;12v in</td>
+</tr>
+<tr class="even">
+<td align="left">Battery &#45;</td>
+<td align="left">23</td>
+<td align="left">21/4</td>
+<td align="left">GND</td>
+</tr>
+<tr class="odd">
+<td align="left">WAS 5V</td>
+<td align="left">1</td>
+<td align="left"></td>
+<td align="left">Power WAS 5v</td>
+</tr>
+<tr class="even">
+<td align="left">WAS GND</td>
+<td align="left">4</td>
+<td align="left">21/23</td>
+<td align="left">GND WAS</td>
+</tr>
+<tr class="odd">
+<td align="left">WAS Low</td>
+<td align="left">3</td>
+<td align="left"></td>
+<td align="left">Used for differential WAS (Factory installed WAS)</td>
+</tr>
+<tr class="even">
+<td align="left">WAS High</td>
+<td align="left">2</td>
+<td align="left"></td>
+<td align="left">WAS Signal</td>
+</tr>
+<tr class="odd">
+<td align="left">Steerswitch</td>
+<td align="left">8</td>
+<td align="left"></td>
+<td align="left">ON/OFF Autosteering</td>
+</tr>
+<tr class="even">
+<td align="left">Steerswitch GND</td>
+<td align="left">23</td>
+<td align="left">21/4</td>
+<td align="left"></td>
+</tr>
+<tr class="odd">
+<td align="left">Workswitch</td>
+<td align="left">9</td>
+<td align="left"></td>
+<td align="left">ON/OFF sections</td>
+</tr>
+<tr class="even">
+<td align="left">Workswitch GND</td>
+<td align="left">23</td>
+<td align="left">21/4</td>
+<td align="left"></td>
+</tr>
+<tr class="odd">
+<td align="left">Remote/Pressure</td>
+<td align="left">10</td>
+<td align="left"></td>
+<td align="left">Used for pressure sensor in valves or encoder in motor</td>
+</tr>
+<tr class="even">
+<td align="left">Remote/Pressure GND</td>
+<td align="left">23</td>
+<td align="left">21/4</td>
+<td align="left"></td>
+</tr>
+<tr class="odd">
+<td align="left">Left</td>
+<td align="left">5</td>
+<td align="left"></td>
+<td align="left">Power output for motor/valves</td>
+</tr>
+<tr class="even">
+<td align="left">Lock/Right</td>
+<td align="left">6</td>
+<td align="left"></td>
+<td align="left">Power output for motor/valves</td>
+</tr>
+<tr class="odd">
+<td align="left">Lock</td>
+<td align="left">7</td>
+<td align="left"></td>
+<td align="left">Used in valves</td>
+</tr>
+<tr class="even">
+<td align="left">CanH1</td>
+<td align="left">16</td>
+<td align="left"></td>
+<td align="left">Can High Output channel 1</td>
+</tr>
+<tr class="odd">
+<td align="left">CanL1</td>
+<td align="left">17</td>
+<td align="left"></td>
+<td align="left">Can Low Output channel 1</td>
+</tr>
+<tr class="even">
+<td align="left">CanH2</td>
+<td align="left">18</td>
+<td align="left"></td>
+<td align="left">Can High Output channel 2</td>
+</tr>
+<tr class="odd">
+<td align="left">CanL2</td>
+<td align="left">19</td>
+<td align="left"></td>
+<td align="left">Can Low Output channel 2</td>
+</tr>
+<tr class="even">
+<td align="left">Speed &#43;</td>
+<td align="left">14</td>
+<td align="left"></td>
+<td align="left">Output speed pulse &#43;</td>
+</tr>
+<tr class="odd">
+<td align="left">Speed &#45;</td>
+<td align="left">15</td>
+<td align="left"></td>
+<td align="left">Output speed pulse &#45;</td>
+</tr>
+<tr class="even">
+<td align="left">A12</td>
+<td align="left">11</td>
+<td align="left"></td>
+<td align="left">!Use at your own risk! Unprotected connection to pin A12</td>
+</tr>
+<tr class="odd">
+<td align="left">A13</td>
+<td align="left">12</td>
+<td align="left"></td>
+<td align="left">!Use at your own risk! Unprotected connection to pin A13</td>
+</tr>
+<tr class="even">
+<td align="left">A14</td>
+<td align="left">14</td>
+<td align="left"></td>
+<td align="left">!Use at your own risk! Unprotected connection to pin A14</td>
+</tr>
+<tr class="odd">
+<td align="left">&#43;12v Board</td>
+<td align="left">20</td>
+<td align="left"></td>
+<td align="left">&#43;12v Output</td>
+</tr>
+</tbody>
+</table>
+
+#7 *PCB configuration*
+
+1.&#45; 12v or 24v Motor
+
+!vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image28.emf!
+
+2.&#45; Motor or Valves (Jumper configuration)
+
+!{width:566px;height:318px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image29.png!
+
+3.&#45; F9P slot in single mode
+
+!{width:566px;height:318px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image30.png!
+
+!{width:566px;height:318px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image31.png!
+
+#8 *Reading LEDS*
+
+!{width:566px;height:318px;}vertopal_df0f7b2cf2e344eca2faa87eeed7a6ad/media/image32.png!
+
+<table>
+<col width="20%" />
+<col width="13%" />
+<col width="66%" />
+<thead>
+<tr class="header">
+<th align="left">LED</th>
+<th align="left">COLOR</th>
+<th align="left"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">PWR/ETH</td>
+<td align="left">RED</td>
+<td align="left">Power on</td>
+</tr>
+<tr class="even">
+<td align="left">PWR/ETH</td>
+<td align="left">GREEN</td>
+<td align="left">Ethernet active</td>
+</tr>
+<tr class="odd">
+<td align="left">GPS/RTK</td>
+<td align="left">RED</td>
+<td align="left">GPS ON, NO RTK</td>
+</tr>
+<tr class="even">
+<td align="left">GPS/RTK</td>
+<td align="left">GREEN</td>
+<td align="left">GPS ON, RTK ON</td>
+</tr>
+<tr class="odd">
+<td align="left">AS&#45;ACT</td>
+<td align="left">RED</td>
+<td align="left">Steer Module connected and enabled; steer switch off</td>
+</tr>
+<tr class="even">
+<td align="left">AS&#45;ACT</td>
+<td align="left">GREEN</td>
+<td align="left">Autosteer connected and enabled</td>
+</tr>
+</tbody>
+</table>
+
+*9.&#45; Firmware upload*
+
+Teensy uses a special firmware located in :
+
+AgOpenGPS/Support/TeensyModules/Firmware/Autosteer&#95;gps&#95;teensy&#95;vx&#95;x/
+
+vx&#95;x are a version number e.: v5&#95;5
+
+To upload the firmware we use the Arduino IDE 1.8.xx together with the TeensyArduino plugin, or this plugin is already included in version 2.0.xx of the program.
+
+More info in :
+
+"$":https://www.pjrc.com/teensy/teensyduino.html
+
+*10.&#45; F9P configuration and Firmware upload*
+
+Config files are located in :
+
+AgOpenGPS/Support/Ublox F9P Configurations/
+
+Config Upload and firmware update :
+
+"$":https://discourse.agopengps.com/t/f9p-firmware-update-and-config-files/8830
+
